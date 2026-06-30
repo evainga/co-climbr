@@ -14,7 +14,7 @@
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
-    "axios": "^0.19.2",
+    "axios": "^1.17.0",
     "bootstrap": "4.4.1",
     "bootstrap-vue": "2.11.0",
     "core-js": "^3.6.4",
@@ -36,7 +36,7 @@
     "@vue/eslint-config-standard": "^5.1.2",
     "@vue/test-utils": "^1.0.2",
     "babel-eslint": "^10.1.0",
-    "chromedriver": "81",
+    "chromedriver": "149",
     "eslint": "^6.7.2",
     "eslint-plugin-import": "^2.20.2",
     "eslint-plugin-node": "^11.1.0",
